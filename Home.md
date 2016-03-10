@@ -1,7 +1,7 @@
-This wiki contains additional development information and links to projects and sites using AFNetworking. For all code-related documentation, please refer to the bundled documentation in repository or download.
+Inline math equations go in like so: $\omega = d\phi / dt$. Display
+math should get its own line and be put in in double-dollarsigns:
 
-- Read the ["Getting Started" guide](https://github.com/AFNetworking/AFNetworking/wiki/Getting-Started-with-AFNetworking), 
- 
-- Look through the [FAQ](https://github.com/AFNetworking/AFNetworking/wiki/AFNetworking-FAQ) for answers to the most commonly-asked questions about AFNetworking.
+$$I = \int \rho R^{2} dV$$
 
-- Check out the [complete documentation](http://cocoadocs.org/docsets/AFNetworking/) for a comprehensive look at the APIs available in AFNetworking.
+And note that you can backslash-escape any punctuation characters
+which you wish to be displayed literally, ex.: \`foo\`, \*bar\*, etc.
